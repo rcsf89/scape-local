@@ -19,6 +19,28 @@ Scape Local is a native Rust application that brings headset configuration to th
 | **Automation** | Local application/game matching rules, manual override and pinning, and battery thresholds. Physical settings are never applied automatically. |
 | **Appearance** | Three themes, six interface languages, adjustable animations, reduced-motion and high-contrast accommodations. |
 
+## Screenshots
+
+All images show the actual application running with synthetic demonstration data in offline simulation mode.
+
+### Vivid Aurora
+
+![Scape Local – Vivid Aurora dashboard](docs/screenshots/vivid-aurora.png)
+
+### Orbit and Noir Instrument
+
+| Orbit | Noir Instrument |
+| --- | --- |
+| ![Orbit dashboard](docs/screenshots/orbit.png) | ![Noir Instrument dashboard](docs/screenshots/noir-instrument.png) |
+
+### Lighting patterns
+
+![Visual lighting pattern cards](docs/screenshots/lighting.png)
+
+### Parametric equalizer
+
+![Five-band equalizer with demonstration settings](docs/screenshots/equalizer.png)
+
 ## Three visual themes
 
 - **Vivid Aurora** — a deep blue, luminous interface with a sidebar.
