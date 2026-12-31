@@ -1,0 +1,36 @@
+[package]
+name = "scape-local"
+version = "0.2.0"
+edition = "2024"
+description = "Independent native Windows configurator for Fractal Scape headsets"
+repository = "https://github.com/rcsf89/scape-local"
+readme = "README.md"
+# MIT for project-authored code; the separate community preset data has
+# its own provenance notice. See LICENSE and THIRD_PARTY_NOTICES.md.
+license-file = "LICENSE"
+default-run = "scape-local"
+
+[features]
+default = []
+live-hardware = []
+
+[[bin]]
+name = "scape-local"
+path = "src/main.rs"
+
+[[bin]]
+name = "scape-local-live"
+path = "src/live_main.rs"
+required-features = ["live-hardware"]
+
+[dependencies]
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = "1.0.154"
+base64 = "0.22.1"
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.61.2", features = ["Win32_Foundation","Win32_Security","Win32_Devices_DeviceAndDriverInstallation","Win32_Devices_HumanInterfaceDevice","Win32_Devices_Properties","Win32_Storage_FileSystem","Win32_System_IO","Win32_System_Threading","Win32_System_Registry","Win32_System_LibraryLoader","Win32_System_ProcessStatus","Win32_UI_WindowsAndMessaging","Win32_UI_Input_KeyboardAndMouse","Win32_UI_Shell","Win32_UI_Controls_Dialogs","Win32_UI_Controls","Win32_UI_HiDpi","Win32_UI_Accessibility","Win32_Graphics_Gdi"] }
+[profile.release]
+opt-level = "s"
+lto = true
+strip = true

@@ -1,0 +1,19 @@
+# Local build products and generated proofs
+/target/
+/research/
+/backups/
+/captures/
+/logs/
+*.exe
+*.dll
+*.pdb
+*.bmp
+*.zip
+*.log
+*.tmp
+# Local profiles, configuration, locks and exports are not source
+*.json
+*.lock
+!Cargo.lock
+scape-local-data.json
+scape-local-live-data.json
